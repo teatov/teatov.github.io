@@ -9,10 +9,11 @@ import Petscii from '@/components/Petscii.astro';
 import { colors, getColorFromString } from '@/utils/colors';
 
 interface Props {
-  post: CollectionEntry<'blog'>;
+  post: CollectionEntry<'blog'> | CollectionEntry<'pages'>;
+  backUrl?: string;
 }
 
-const { post } = Astro.props;
+const { post, backUrl } = Astro.props;
 const {
   data: { description, cover, pubDate, title, updatedDate },
 } = post;
@@ -28,7 +29,7 @@ const { headings } = await post.render();
         <aside class="top-1 space-y-1 lg:sticky">
           <div class="flex justify-end">
             <a
-              href="/blog"
+              href={backUrl ?? '/blog'}
               class="inline-block bg-grey-dark outline-none hover:bg-cyan hover:text-blue-dark focus-visible:bg-cyan focus-visible:text-blue-dark"
             >
               <span aria-hidden="true">
@@ -53,24 +54,30 @@ const { headings } = await post.render();
         <div
           class="space-y-1 readable:font-sans readable:text-lg readable:leading-8"
         >
-          <div class="flex flex-wrap justify-between gap-x-1">
-            <span class="text-grey-dark">
-              <FormattedDate date={pubDate} />
-              {
-                updatedDate && (
-                  <span>
-                    UPD:
-                    <FormattedDate date={updatedDate} />
-                  </span>
-                )
-              }
-            </span>
-          </div>
-          <p class="font-c64p text-grey-medium readable:font-sans">
-            {description}
-          </p>
+          {
+            pubDate && (
+              <div class="flex flex-wrap justify-between gap-x-1">
+                <span class="text-grey-dark">
+                  <FormattedDate date={pubDate} />
+                  {updatedDate && (
+                    <span>
+                      UPD:
+                      <FormattedDate date={updatedDate} />
+                    </span>
+                  )}
+                </span>
+              </div>
+            )
+          }
+          {
+            description && (
+              <p class="font-c64p text-grey-medium readable:font-sans">
+                {description}
+              </p>
+            )
+          }
           <hr class="border-0.0625 border-dashed" />
-          <div class="prose font-c64p text-grey-light readable:font-sans">
+          <div class="prose font-c64p text-white readable:font-sans">
             <slot />
           </div>
         </div>

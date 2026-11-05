@@ -1,8 +1,12 @@
 import type { CollectionEntry } from 'astro:content';
-import { getCollection } from 'astro:content';
+import { getCollection, getEntry } from 'astro:content';
 
 export async function getAllPosts() {
   return await getCollection('blog', ({ data }) => data.draft !== true);
+}
+
+export async function getPost(name: string) {
+  return await getEntry('blog', name)!;
 }
 
 export function sortMDByDate(posts: Array<CollectionEntry<'blog'>>) {

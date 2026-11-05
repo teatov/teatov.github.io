@@ -88,6 +88,10 @@
         @apply inline;
       }
     }
+
+    p > img {
+      max-height: 500px;
+    }
   }
 }
 

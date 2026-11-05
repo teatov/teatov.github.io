@@ -1,14 +1,13 @@
 import { z, defineCollection } from 'astro:content';
-import { colors } from '@/utils/colors';
 
 const blog = defineCollection({
   type: 'content',
   schema: ({ image }) =>
     z.object({
       title: z.string(),
-      description: z.string(),
+      description: z.string().optional(),
       color: z.enum(['red', 'yellow', 'green', 'blue']),
-      pubDate: z.coerce.date(),
+      pubDate: z.coerce.date().optional(),
       updatedDate: z.coerce.date().optional(),
       cover: z
         .object({
