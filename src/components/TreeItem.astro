@@ -78,6 +78,7 @@ const directoryInfo = musicInfo[directory.name as keyof typeof musicInfo] as
               .replace('.mp3', '')
               .replace('.wav', '')
               .replace('.ogg', '')
+              .replace('.mpga', '')
               .replace('/mnt/shared/Music/', '.');
             const trackInfo = musicInfo[name as keyof typeof musicInfo] as
               | ItemInfo
