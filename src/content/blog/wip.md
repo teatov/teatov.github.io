@@ -10,7 +10,7 @@ Hi. I love making stuff. Also I'm very bad at finishing stuff.
 As a result, I have lots of projects I'm spreading my attention across.
 
 Here I decided to catalogue all somewhat notable things I'm currently
-working on here, grouped by their scope.
+working on, grouped by their scope.
 
 I post updates on my [Bluesky](https://bsky.app/profile/teatov.xyz)
 and [Mastodon](https://mastodon.gamedev.place/@teatov).

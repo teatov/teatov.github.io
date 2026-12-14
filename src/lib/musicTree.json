@@ -3271,7 +3271,22 @@
           {"type":"file","name":"15. Koganusan.mp3"},
           {"type":"file","name":"16. Espagnole (Bonus).mp3"},
           {"type":"file","name":"17. Haunted Lands (Bonus).mp3"},
-          {"type":"file","name":"18. Cages & Chains (Bonus).mp3"}
+          {"type":"file","name":"18. Cages & Chains (Bonus).mp3"},
+          {"type":"directory","name":"Adventure Mode","contents":[
+            {"type":"file","name":"01. Strike It Again.mp3"},
+            {"type":"file","name":"02. The Capital.mp3"},
+            {"type":"file","name":"03. Bruising The Fat (Shar Ikal).mp3"},
+            {"type":"file","name":"04. Life of Adventure.mp3"},
+            {"type":"file","name":"05. Beyond The Gates.mp3"},
+            {"type":"file","name":"06. Hamlet Memoirs.mp3"},
+            {"type":"file","name":"07. Night Creature.mp3"},
+            {"type":"file","name":"08. Into The Pits.mp3"},
+            {"type":"file","name":"09. Sisters of War.mp3"},
+            {"type":"file","name":"10. Cannibal.mp3"},
+            {"type":"file","name":"11. Pony Rider.mp3"},
+            {"type":"file","name":"12. Two Coins.mp3"},
+            {"type":"file","name":"13. Losing Is Fun.mp3"}
+          ]}
         ]},
         {"type":"file","name":"Toady One - Dwarf Fortress.mp3"}
       ]},
@@ -3970,6 +3985,17 @@
         {"type":"file","name":"4 A Picture In Motion.mp3"},
         {"type":"file","name":"5 Wisdom Of Rage.mp3"}
       ]},
+      {"type":"directory","name":"Furious Karting","contents":[
+        {"type":"file","name":"01. The Herbaliser featuring What What - The Blend.mp3"},
+        {"type":"file","name":"02. Six Ray Sun - Wildcats.mp3"},
+        {"type":"file","name":"03. Def Tax - Rare Ride.mp3"},
+        {"type":"file","name":"04. Feedback Citizens - I Want More Money.mp3"},
+        {"type":"file","name":"05. The Herbaliser - Turnaround.mp3"},
+        {"type":"file","name":"06. Feedback Citizens - Blackmailer.mp3"},
+        {"type":"file","name":"07. Styly Cee - Here Comes Son.mp3"},
+        {"type":"file","name":"08. The Herbaliser - The Missing Suitcase.mp3"},
+        {"type":"file","name":"09. Mark Smith's Furious Mash Up.mp3"}
+      ]},
       {"type":"directory","name":"Fuzion Frenzy","contents":[
         {"type":"file","name":"01. Fuzion Frenzy.mp3"},
         {"type":"file","name":"02. Radio Waves.mp3"},
@@ -4161,7 +4187,7 @@
         {"type":"file","name":"2-08. [Household] - Boss.mp3"},
         {"type":"file","name":"2-10. [Guwange-sama] - Last Boss.mp3"}
       ]},
-      {"type":"directory","name":"Heavy Metal: F.A.K.K. 2","contents":[
+      {"type":"directory","name":"Heavy Metal F.A.K.K. 2","contents":[
         {"type":"file","name":"01. Heavy Metal Fire (feat. Jenny Lougheed).mp3"}
       ]},
       {"type":"directory","name":"_Hideki Naganuma","contents":[
@@ -6579,40 +6605,40 @@
         {"type":"file","name":"20 Like The Sun In The Sky Ver. English.mp3"}
       ]},
       {"type":"directory","name":"My Summer Car","contents":[
-        {"type":"file","name":"01. Wrathrone Carnal Lust.mp3"},
-        {"type":"file","name":"02. Vitusgarvã¡reva Euroapocalypse.mp3"},
-        {"type":"file","name":"03. Tajukangas Paskat Housussa Vaeltaa.mp3"},
-        {"type":"file","name":"04. Rauski Sata Kipinää.mp3"},
-        {"type":"file","name":"05. Porilaisten Marssi My Summer Car Intro.mp3"},
-        {"type":"file","name":"06. Polaventris Transsi Utare.mp3"},
-        {"type":"file","name":"07. Polaventris Pyha Utare.mp3"},
-        {"type":"file","name":"08. Polaventris Nessu Utare.mp3"},
-        {"type":"file","name":"09. Polaventris Nakutus Utare.mp3"},
-        {"type":"file","name":"10. Polaventris Kuilu2.mp3"},
-        {"type":"file","name":"11. Polaventris Klapi3.mp3"},
-        {"type":"file","name":"12. Polaventris Klapi.mp3"},
-        {"type":"file","name":"13. Polaventris Kiuas2.mp3"},
-        {"type":"file","name":"14. Polaventris Kiuas.mp3"},
-        {"type":"file","name":"15. Polaventris Keski Utare.mp3"},
-        {"type":"file","name":"16. Olli Helander Loska Enkeli.mp3"},
-        {"type":"file","name":"17. Nerk You Say.mp3"},
-        {"type":"file","name":"18. Nerk What's Real.mp3"},
-        {"type":"file","name":"19. Nerk To Be No Winds.mp3"},
-        {"type":"file","name":"20. Nerk Sad And Done.mp3"},
-        {"type":"file","name":"21. Nerk Entropy.mp3"},
-        {"type":"file","name":"22. Nerk Easy Life.mp3"},
-        {"type":"file","name":"46. Msc Soundtrack Toniylijani Demo.mp3"},
-        {"type":"file","name":"47. Maria Korva ' Iloiset Pojat Ruuhkavuosien Rakkaus.mp3"},
-        {"type":"file","name":"48. Let The Beat Control Your Body Dr.Vector.mp3"},
-        {"type":"file","name":"49. Ktropr Marjatta.mp3"},
-        {"type":"file","name":"50. Jörkka Sten Rakkauden Pyorteet.mp3"},
-        {"type":"file","name":"52. Jorma Pulkkonen ' Kipeät Kikkelit Riitta Rakas, Miksi.mp3"},
-        {"type":"file","name":"53. Johannes Rojola Lennetään Avaruustanssiin.mp3"},
-        {"type":"file","name":"54. Johannes Rojola Ievan Polokka.mp3"},
-        {"type":"file","name":"55. Heikki Mustonen Routainen Maa.mp3"},
-        {"type":"file","name":"56. Heikki Mustonen Rock 'n' Roll Mix.mp3"},
-        {"type":"file","name":"57. Heikki Mustonen Kesäbiisi.mp3"},
-        {"type":"file","name":"58. Boogienation Ktropr.mp3"}
+        {"type":"file","name":"01. Wrathrone - Carnal Lust.mp3"},
+        {"type":"file","name":"02. Vitusgarvã¡reva - Euroapocalypse.mp3"},
+        {"type":"file","name":"03. Tajukangas Paskat - Housussa Vaeltaa.mp3"},
+        {"type":"file","name":"04. Rauski - Sata Kipinää.mp3"},
+        {"type":"file","name":"05. Porilaisten Marssi - My Summer Car Intro.mp3"},
+        {"type":"file","name":"06. Polaventris - Transsi Utare.mp3"},
+        {"type":"file","name":"07. Polaventris - Pyha Utare.mp3"},
+        {"type":"file","name":"08. Polaventris - Nessu Utare.mp3"},
+        {"type":"file","name":"09. Polaventris - Nakutus Utare.mp3"},
+        {"type":"file","name":"10. Polaventris - Kuilu2.mp3"},
+        {"type":"file","name":"11. Polaventris - Klapi3.mp3"},
+        {"type":"file","name":"12. Polaventris - Klapi.mp3"},
+        {"type":"file","name":"13. Polaventris - Kiuas2.mp3"},
+        {"type":"file","name":"14. Polaventris - Kiuas.mp3"},
+        {"type":"file","name":"15. Polaventris - Keski Utare.mp3"},
+        {"type":"file","name":"16. Olli Helander - Loska Enkeli.mp3"},
+        {"type":"file","name":"17. Nerk - You Say.mp3"},
+        {"type":"file","name":"18. Nerk - What's Real.mp3"},
+        {"type":"file","name":"19. Nerk - To Be No Winds.mp3"},
+        {"type":"file","name":"20. Nerk - Sad And Done.mp3"},
+        {"type":"file","name":"21. Nerk- Entropy.mp3"},
+        {"type":"file","name":"22. Nerk - Easy Life.mp3"},
+        {"type":"file","name":"46. Msc Soundtrack - Toniylijani Demo.mp3"},
+        {"type":"file","name":"47. Maria Korva- Iloiset  Pojat Ruuhkavuosien Rakkaus.mp3"},
+        {"type":"file","name":"48. Dr.Vector-  Let The Beat Control Your Body.mp3"},
+        {"type":"file","name":"49. Ktropr - Marjatta.mp3"},
+        {"type":"file","name":"50. Jörkka Sten - Rakkauden Pyorteet.mp3"},
+        {"type":"file","name":"52. Jorma Pulkkonen- Kipeät Kikkelit Riitta Rakas, Miksi.mp3"},
+        {"type":"file","name":"53. Johannes Rojola- Lennetään Avaruustanssiin.mp3"},
+        {"type":"file","name":"54. Johannes Rojola - Ievan Polokka.mp3"},
+        {"type":"file","name":"55. Heikki Mustonen - Routainen Maa.mp3"},
+        {"type":"file","name":"56. Heikki Mustonen - Rock 'n' Roll Mix.mp3"},
+        {"type":"file","name":"57. Heikki Mustonen-  Kesäbiisi.mp3"},
+        {"type":"file","name":"58. Boogienation - Ktropr.mp3"}
       ]},
       {"type":"directory","name":"Needy Girl Overdose","contents":[
         {"type":"file","name":"02. Desire for Approval.mp3"},
@@ -9060,6 +9086,72 @@
         {"type":"file","name":"25. Rhinehold Manor (High Quality Version).mp3"},
         {"type":"file","name":"26. The Village Awakens (High Quality Version).mp3"}
       ]},
+      {"type":"directory","name":"Project Zomboid","contents":[
+        {"type":"file","name":"01. (Untitled) ＂32＂.mp3"},
+        {"type":"file","name":"02. (Untitled) ＂33＂.mp3"},
+        {"type":"file","name":"03. (Untitled) ＂34＂.mp3"},
+        {"type":"file","name":"04. (Untitled) ＂35＂.mp3"},
+        {"type":"file","name":"05. (Untitled) ＂36＂.mp3"},
+        {"type":"file","name":"06. Alone.mp3"},
+        {"type":"file","name":"07. Barricading.mp3"},
+        {"type":"file","name":"08. Calm Before the Storm.mp3"},
+        {"type":"file","name":"09. Chase.mp3"},
+        {"type":"file","name":"10. Death.mp3"},
+        {"type":"file","name":"11. Decrepit Buildings.mp3"},
+        {"type":"file","name":"12. Desperate Escape.mp3"},
+        {"type":"file","name":"13. Echoes from Before.mp3"},
+        {"type":"file","name":"14. Everything's Gone.mp3"},
+        {"type":"file","name":"15. Fight or Flight.mp3"},
+        {"type":"file","name":"16. Finally Calm.mp3"},
+        {"type":"file","name":"17. Find a Way.mp3"},
+        {"type":"file","name":"18. Gear Up.mp3"},
+        {"type":"file","name":"19. Get Ready.mp3"},
+        {"type":"file","name":"20. Go it Alone.mp3"},
+        {"type":"file","name":"21. Holding Out Hope.mp3"},
+        {"type":"file","name":"22. Introduction.mp3"},
+        {"type":"file","name":"23. Keep Moving.mp3"},
+        {"type":"file","name":"24. Looking Around.mp3"},
+        {"type":"file","name":"25. Maybe Not.mp3"},
+        {"type":"file","name":"26. Maybe We Can Win This.mp3"},
+        {"type":"file","name":"27. More Are Coming.mp3"},
+        {"type":"file","name":"28. Mourning.mp3"},
+        {"type":"file","name":"29. No Going Back.mp3"},
+        {"type":"file","name":"30. No Signal.mp3"},
+        {"type":"file","name":"31. No Time.mp3"},
+        {"type":"file","name":"32. Only One Way.mp3"},
+        {"type":"file","name":"33. Overrun.mp3"},
+        {"type":"file","name":"34. Passing Time.mp3"},
+        {"type":"file","name":"35. Patch Up.mp3"},
+        {"type":"file","name":"36. Press On.mp3"},
+        {"type":"file","name":"37. Raiders.mp3"},
+        {"type":"file","name":"38. Rest.mp3"},
+        {"type":"file","name":"39. Run.mp3"},
+        {"type":"file","name":"40. Saying Goodbye.mp3"},
+        {"type":"file","name":"41. Sunrise.mp3"},
+        {"type":"file","name":"42. Sunset.mp3"},
+        {"type":"file","name":"43. Surrounded.mp3"},
+        {"type":"file","name":"44. Take Stock.mp3"},
+        {"type":"file","name":"45. The Horde.mp3"},
+        {"type":"file","name":"46. The Inevitable.mp3"},
+        {"type":"file","name":"47. The Plan.mp3"},
+        {"type":"file","name":"48. The Zombie Threat.mp3"},
+        {"type":"file","name":"49. Theme Remix.mp3"},
+        {"type":"file","name":"50. They Were Once Here.mp3"},
+        {"type":"file","name":"51. They're Close.mp3"},
+        {"type":"file","name":"52. Thinking of the Past.mp3"},
+        {"type":"file","name":"53. Touch and Go.mp3"},
+        {"type":"file","name":"54. Travelling.mp3"},
+        {"type":"file","name":"55. Tread Carefully.mp3"},
+        {"type":"file","name":"56. Waiting.mp3"},
+        {"type":"file","name":"57. Wandering.mp3"},
+        {"type":"file","name":"58. What Was Lost, Mutation I.mp3"},
+        {"type":"file","name":"59. What Was Lost, Mutation II.mp3"},
+        {"type":"file","name":"60. What Was Lost.mp3"},
+        {"type":"file","name":"61. Where Is Everyone.mp3"},
+        {"type":"file","name":"62. Work Fast.mp3"},
+        {"type":"file","name":"63. Working.mp3"},
+        {"type":"file","name":"64. ＂Misc＂.mp3"}
+      ]},
       {"type":"directory","name":"PUSS","contents":[
         {"type":"file","name":"10. Agnosia_Rumble.mp3"},
         {"type":"file","name":"11. Annihilation_Rave.mp3"},
@@ -11051,6 +11143,49 @@
             {"type":"file","name":"16 - LIVE & LEARN ...Main Theme of ''SONIC ADVENTURE 2'' (Instrumental).mp3"}
           ]}
         ]},
+        {"type":"directory","name":"Sonic and the Secret Rings","contents":[
+          {"type":"file","name":"1-01 Seven Rings in Hand.mp3"},
+          {"type":"file","name":"1-02 The Lost Prologue.mp3"},
+          {"type":"file","name":"1-03 Let the Speed Mend It.mp3"},
+          {"type":"file","name":"1-04 Poison Spear.mp3"},
+          {"type":"file","name":"1-05 The Wicked Wild.mp3"},
+          {"type":"file","name":"1-06 The Palace That Was Found.mp3"},
+          {"type":"file","name":"1-07 How It Started.mp3"},
+          {"type":"file","name":"1-08 High and Broken.mp3"},
+          {"type":"file","name":"1-09 No Way Through.mp3"},
+          {"type":"file","name":"1-10 Blue on the Run.mp3"},
+          {"type":"file","name":"1-11 The White of Sky.mp3"},
+          {"type":"file","name":"1-12 Unawakening Float.mp3"},
+          {"type":"file","name":"1-13 It Has Come to This.mp3"},
+          {"type":"file","name":"1-14 Worth a Chance.mp3"},
+          {"type":"file","name":"2-01 The Last Palace.mp3"},
+          {"type":"file","name":"2-02 Sandstorm.mp3"},
+          {"type":"file","name":"2-03 Power of the Ring.mp3"},
+          {"type":"file","name":"2-04 Misgiving.mp3"},
+          {"type":"file","name":"2-05 Judgment.mp3"},
+          {"type":"file","name":"2-06 Ali Baba and Sinbad Rescued.mp3"},
+          {"type":"file","name":"2-07 Shimmer of Hot Air.mp3"},
+          {"type":"file","name":"2-08 The Legendary Blue Hedgehog.mp3"},
+          {"type":"file","name":"2-09 His Fate.mp3"},
+          {"type":"file","name":"2-10 Shimmer of Hot Air 'Heartbeat'.mp3"},
+          {"type":"file","name":"2-11 King of King.mp3"},
+          {"type":"file","name":"2-12 The Promise.mp3"},
+          {"type":"file","name":"2-13 Shimmer of Hot Air 'Rage'.mp3"},
+          {"type":"file","name":"2-14 Miss You.mp3"},
+          {"type":"file","name":"2-15 Revive.mp3"},
+          {"type":"file","name":"2-16 Character Select.mp3"},
+          {"type":"file","name":"2-17 Advertise.mp3"},
+          {"type":"file","name":"2-18 Party Dress.mp3"},
+          {"type":"file","name":"2-19 Yellow Sneakers.mp3"},
+          {"type":"file","name":"2-20 Blue Shirt.mp3"},
+          {"type":"file","name":"2-21 Violin Beginner's Class.mp3"},
+          {"type":"file","name":"2-22 Violin Middle Class.mp3"},
+          {"type":"file","name":"2-23 Violin Higher's Class.mp3"},
+          {"type":"file","name":"2-24 White Gloves.mp3"},
+          {"type":"file","name":"2-25 Pull On It!.mp3"},
+          {"type":"file","name":"2-26 Purple Pants.mp3"},
+          {"type":"file","name":"2-27 Worth a Chance (Original Version).mp3"}
+        ]},
         {"type":"directory","name":"Sonic CD","contents":[
           {"type":"file","name":"01 - Sonic - You Can Do Anything.mp3"},
           {"type":"file","name":"03 - Little Planet.mp3"},
@@ -11815,6 +11950,17 @@
         {"type":"file","name":"5-7. The Fabric of Space.mp3"},
         {"type":"file","name":"5-8. A Thousand Countless Worlds.mp3"},
         {"type":"file","name":"5-9. A Millions Or So Nebula.mp3"}
+      ]},
+      {"type":"directory","name":"Stake Fortune Fighters","contents":[
+        {"type":"file","name":"Buddha Passage.mp3"},
+        {"type":"file","name":"Crocodile Island.mp3"},
+        {"type":"file","name":"Dragon Statue.mp3"},
+        {"type":"file","name":"Forgotten Hill.mp3"},
+        {"type":"file","name":"Hand Temple.mp3"},
+        {"type":"file","name":"Lord Castle.mp3"},
+        {"type":"file","name":"Merry Moon Circus.mp3"},
+        {"type":"file","name":"Theme.mp3"},
+        {"type":"file","name":"Water Garden.mp3"}
       ]},
       {"type":"directory","name":"Stardew Valley","contents":[
         {"type":"file","name":"01. Stardew Valley Overture.mp3"},
@@ -14509,6 +14655,7 @@
       {"type":"file","name":"DJ ЕБАН feat. GMO - Ебан (metal remix).mp3"},
       {"type":"file","name":"ending - We Built This Touhou Project.mp3"},
       {"type":"file","name":"EXT4NT - エッグロック (EGGROCK)【音MAD】.mp3"},
+      {"type":"file","name":"Flavio - THIS VIDEO CONTAINS FLOWER MAN.mp3"},
       {"type":"file","name":"Groose's Theme - [ dj-Jo Remix ].mp3"},
       {"type":"directory","name":"hashtagmashup","contents":[
         {"type":"file","name":"Adil Kumisbekov - Hill Climb Racing + Nightcall.mp3"},
@@ -14945,7 +15092,7 @@
           {"type":"file","name":"99. Bowflex Crew - Bowflex for the 26th Century.mp3"}
         ]},
         {"type":"file","name":"Enysmo - Concept of Love (Concept of Everything Mix).mp3"},
-        {"type":"directory","name":"Eternal Katamari Original Soundtrack Vol. 1 ~ Katamari Quality Damacy","contents":[
+        {"type":"directory","name":"Eternal Katamari Original Soundtrack Vol. 1 _ Katamari Quality Damacy","contents":[
           {"type":"file","name":"10. fusoxide - Galactic Mind Virus.mp3"},
           {"type":"file","name":"11. Monochrome & suzie - RACING KATAMARI.mp3"},
           {"type":"file","name":"12. YourBirthCertificate - Rolling Strings, Solid Ground.mp3"},
@@ -14982,7 +15129,7 @@
         {"type":"file","name":"Grant Kirkhopeless - Pause Screen - Poop and the Power of Pee Farts & Burps.mp3"},
         {"type":"file","name":"Hinchy (+ special thanks to Marioshi) - A Ghost's Bean Soup.mp3"},
         {"type":"file","name":"Hwc - Meener Than You.mp3"},
-        {"type":"directory","name":"Jet Set Radio Evolution SIIVA Original Tracks ~ Vol. 0","contents":[
+        {"type":"directory","name":"Jet Set Radio Evolution SIIVA Original Tracks _ Vol. 0","contents":[
           {"type":"file","name":"10. fusoxide - The Electrisco.mp3"},
           {"type":"file","name":"11. digboye - Funk Goes On (Funk'd Up Mix).mp3"},
           {"type":"file","name":"12. dante ft. Charles Ritz - Neon Nights (LIGHTS UP EVOLUTION MIX).mp3"},
@@ -15015,7 +15162,7 @@
           {"type":"file","name":"8. l4ureleye - Groove of the NHC.mp3"},
           {"type":"file","name":"9. Garrett Williamson - Slot House (Jet Set Remix).mp3"}
         ]},
-        {"type":"directory","name":"Jet Set Radio Evolution SIIVA Original Tracks ~ Vol. 1","contents":[
+        {"type":"directory","name":"Jet Set Radio Evolution SIIVA Original Tracks _ Vol. 1","contents":[
           {"type":"file","name":"10. Splurgy - Vital Testing Apparatus.mp3"},
           {"type":"file","name":"11. c4nvm - TOO MUCH FOR TOKYO-TO!.mp3"},
           {"type":"file","name":"12. ANGELWHISPER - Funkin' In Heaven.mp3"},
@@ -15049,7 +15196,7 @@
           {"type":"file","name":"8. Enysmo - The Concept of Love (Concept of Everything Mix).mp3"},
           {"type":"file","name":"9. COMMONHERO - flushstyle (hazardous mix).mp3"}
         ]},
-        {"type":"directory","name":"Jet Set Radio Evolution SIIVA Original Tracks ~ Vol. 2","contents":[
+        {"type":"directory","name":"Jet Set Radio Evolution SIIVA Original Tracks _ Vol. 2","contents":[
           {"type":"file","name":"10. SHUTDOWNVisualizer - stoptheworldforme.mp3"},
           {"type":"file","name":"11. Keziah_L - recipe for the perfect goon.mp3"},
           {"type":"file","name":"12. Monochrome, Vubobinali - biz.mp3"},
@@ -15497,6 +15644,7 @@
         {"type":"file","name":"ASH DA HERO - Judgement.mp3"},
         {"type":"file","name":"Unison Square Garden - Chaos Ga Kiwamaru.mp3"}
       ]},
+      {"type":"file","name":"Creepy Nuts - Otonoke.mp3"},
       {"type":"file","name":"David Newman - Worthless (The Brave Little Toaster OST).mp3"},
       {"type":"directory","name":"Felix Colgrave","contents":[
         {"type":"file","name":"Felix Colgrave - Infernum.mp3"},
@@ -18067,6 +18215,7 @@
       {"type":"file","name":"Matt Dusk - Looping The Rooms (Backrooms Universe) English 60's Version.mp3"},
       {"type":"file","name":"Merv Griffin - House of Horrors.mp3"},
       {"type":"file","name":"MGMT - Brian Eno.mp3"},
+      {"type":"file","name":"MGMT - Electric Feel (Justice Remix).mp3"},
       {"type":"file","name":"MGMT - Electric Feel.mp3"},
       {"type":"file","name":"MGMT - When You Die.mp3"},
       {"type":"file","name":"Moon Hooch - Dancing Dwarf.mp3"},
@@ -18143,6 +18292,7 @@
         {"type":"file","name":"9. Curly Romance.mp3"}
       ]},
       {"type":"file","name":"Psychedelic Porn Crumpets - Hymn for a Droid.mp3"},
+      {"type":"file","name":"Puscifer - Green Valley.mp3"},
       {"type":"file","name":"Raspberries - Go All The Way.mp3"},
       {"type":"file","name":"Reverend & The Makers - Heavyweight Champion of the World.mp3"},
       {"type":"file","name":"RJD2 - Ghostwriter.mp3"},
@@ -18154,7 +18304,7 @@
           {"type":"file","name":"1. 45 Spiders.mp3"},
           {"type":"file","name":"2. Chant.mp3"},
           {"type":"file","name":"3. Lover.mp3"},
-          {"type":"file","name":"4. Don't You Haunt Me, Baby.mp3.mpga"},
+          {"type":"file","name":"4. Don't You Haunt Me, Baby.mp3"},
           {"type":"file","name":"5. Last Dance.mp3"}
         ]}
       ]},
@@ -18172,6 +18322,7 @@
         {"type":"file","name":"8. Parsec.mp3"},
         {"type":"file","name":"9. Ticker-Tape of the Unconscious.mp3"}
       ]},
+      {"type":"file","name":"Styx - Mr Roboto.mp3"},
       {"type":"file","name":"Sum 41 - In Too Deep.mp3"},
       {"type":"directory","name":"Superorganism","contents":[
         {"type":"file","name":"10. Night Time.mp3"},
@@ -18255,7 +18406,9 @@
       {"type":"file","name":"Turbowolf - The Free Life.mp3"},
       {"type":"file","name":"TV Girl - Birds Dont Sing.mp3"},
       {"type":"file","name":"TV Girl - Heaven is a Bedroom.mp3"},
+      {"type":"file","name":"TV Girl - Taking What's Not Yours.mp3"},
       {"type":"file","name":"TV Girl - The Getaway.mp3"},
+      {"type":"file","name":"TV On The Radio - DLZ.mp3"},
       {"type":"directory","name":"Two Door Cinema Club","contents":[
         {"type":"file","name":"Two Door Cinema Club - Are We Ready (Wreck).mp3"},
         {"type":"file","name":"Two Door Cinema Club - Bad Decisions.mp3"},
@@ -18322,6 +18475,7 @@
       {"type":"file","name":"Yuri Morozov - Неизъяснимое (Part 3).mp3"},
       {"type":"file","name":"Zackery Wilson - Digifood.mp3"},
       {"type":"file","name":"Zammuto - It Can Feel So Good.mp3"},
+      {"type":"file","name":"Аквариум - Пошёл Вон Вавилон.mp3"},
       {"type":"file","name":"ВИА ГРА - Бриллианты.mp3"},
       {"type":"file","name":"Кассиопея - Железный дровосек.mp3"},
       {"type":"file","name":"Монгол Шуудан - Седьмой патрон.mp3"},
@@ -18469,6 +18623,7 @@
         {"type":"file","name":"bill wurtz - i'm crazy _ it's raining.mp3"},
         {"type":"file","name":"bill wurtz - i'm scared.mp3"},
         {"type":"file","name":"bill wurtz - in california.mp3"},
+        {"type":"file","name":"bill wurtz - in the future"},
         {"type":"file","name":"bill wurtz - La de da de da de da de day oh.mp3"},
         {"type":"file","name":"bill wurtz - long long long journey.mp3"},
         {"type":"file","name":"bill wurtz - meet me in september.mp3"},
@@ -19430,11 +19585,15 @@
       ]},
       {"type":"directory","name":"Skycolourgirl","contents":[
         {"type":"file","name":"Skycolourgirl - Alphabet.mp3"},
+        {"type":"file","name":"Skycolourgirl - Ambulocetus (Instrumental).mp3"},
+        {"type":"file","name":"Skycolourgirl - Ambulocetus.mp3"},
         {"type":"file","name":"Skycolourgirl - Brand New Alphabet.mp3"},
         {"type":"file","name":"Skycolourgirl - Outside (Come On).mp3"},
         {"type":"file","name":"Skycolourgirl - See You Soon!.mp3"},
         {"type":"file","name":"Skycolourgirl - Thinking 2 Much (Instrumental).mp3"},
-        {"type":"file","name":"Skycolourgirl - Thinking 2 Much.mp3"}
+        {"type":"file","name":"Skycolourgirl - Thinking 2 Much.mp3"},
+        {"type":"file","name":"Skycolourgirl - Working Late (Instrumental).mp3"},
+        {"type":"file","name":"Skycolourgirl - Working Late.mp3"}
       ]},
       {"type":"directory","name":"Spaghoner","contents":[
         {"type":"file","name":"MYSTERIOUS DJ SET： THE WRETCHED PREMIERE OF DJ COOPS D.mp3"},
@@ -19596,6 +19755,5 @@
       {"type":"file","name":"YTMND - Blue Ball Machine.mp3"}
     ]}
   ]}
-,
-  {"type":"report","directories":933,"files":17735}
+,  {"type":"report","directories":938,"files":17884}
 ]
