@@ -18476,6 +18476,8 @@
       {"type":"file","name":"Zackery Wilson - Digifood.mp3"},
       {"type":"file","name":"Zammuto - It Can Feel So Good.mp3"},
       {"type":"file","name":"Аквариум - Пошёл Вон Вавилон.mp3"},
+      {"type":"file","name":"Аквариум - Стаканы.mp3"},
+      {"type":"file","name":"Аквариум - Что нам делать с пьяным матросом.mp3"},
       {"type":"file","name":"ВИА ГРА - Бриллианты.mp3"},
       {"type":"file","name":"Кассиопея - Железный дровосек.mp3"},
       {"type":"file","name":"Монгол Шуудан - Седьмой патрон.mp3"},
@@ -19755,5 +19757,5 @@
       {"type":"file","name":"YTMND - Blue Ball Machine.mp3"}
     ]}
   ]}
-,  {"type":"report","directories":938,"files":17884}
+,  {"type":"report","directories":938,"files":17886}
 ]
